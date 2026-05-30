@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentupdate",
+        "uuid": 3541125,
+        "checksum": "unm5u"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
